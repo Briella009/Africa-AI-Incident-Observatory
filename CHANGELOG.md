@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Added — 2026-11-18
+- WATCH-004: Nigerian campaign-image allegation, with provisional AI attribution and conflicting posting dates preserved.
+- Linked evidence note with original sources, documented impact, oversight implications and verification limits. Core records and archived release snapshots remain unchanged.
+
 ## 0.2.3 - 2026-09-16
 
 ### Added
