@@ -47,7 +47,8 @@ def test_promoted_operational_records_resolve_to_core_records():
     for row in promoted:
         core_id = row['promoted_core_id']
         assert core_id in core
-        assert row['promoted_in_release'] == '0.2.0'
+        expected_release = {'AAIO-OP-0001': '0.2.0', 'AAIO-OP-0002': '0.2.0', 'AAIO-OP-0003': '0.3.0'}
+        assert row['promoted_in_release'] == expected_release[row['incident_id']]
         assert core[core_id]['title'] == row['title']
         assert core[core_id]['evidence_confidence'] == row['evidence_confidence']
         assert core[core_id]['source_1_url'] == row['source_1_url']

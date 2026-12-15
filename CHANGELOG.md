@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.3.0 - 2026-12-15
+
+- Added AAIO-0020 through AAIO-0023 following evidence reviews #18 through #21.
+- Linked operational record AAIO-OP-0003 to the reported Nigerian border assistant disclosure. The agency acknowledgement concerns the wider incident.
+- Recorded publication dates, source roles and unresolved impact for each case.
 
 ### Added — 2026-11-18
 - WATCH-004: Nigerian campaign-image allegation, with provisional AI attribution and conflicting posting dates preserved.
