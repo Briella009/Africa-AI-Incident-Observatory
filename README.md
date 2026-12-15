@@ -5,14 +5,14 @@
 [![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://aaio-africa.streamlit.app/)
 [![Validate data](https://github.com/Briella009/Africa-AI-Incident-Observatory/actions/workflows/validate-data.yml/badge.svg)](https://github.com/Briella009/Africa-AI-Incident-Observatory/actions/workflows/validate-data.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22789831.svg)](https://doi.org/10.5281/zenodo.22789831)
-![Records](https://img.shields.io/badge/verified%20core%20records-19-0f766e)
-![Version](https://img.shields.io/badge/dataset-v0.2.3-516b78)
+![Records](https://img.shields.io/badge/verified%20core%20records-23-0f766e)
+![Version](https://img.shields.io/badge/dataset-v0.3.0-516b78)
 ![License](https://img.shields.io/badge/code-MIT-blue)
 ![Data](https://img.shields.io/badge/data-CC%20BY%204.0-green)
 
 **Dashboard:** https://aaio-africa.streamlit.app/
 
-**Current dataset:** v0.2.3 · 19 curated core records · 9 primary African countries · 3 multilingual source families · operational evidence provenance · AIID/OECD semantic interoperability · scheduled public-source resilience monitoring · DOI-backed v0.2.0 archive
+**Current dataset:** v0.3.0 · 23 curated core records · 9 primary African countries · 3 multilingual source families · operational evidence provenance · AIID/OECD semantic interoperability · scheduled public-source resilience monitoring · DOI-backed v0.2.0 archive
 
 **Quick links:** [Explore data](data/incidents.csv) · [Dashboard](https://aaio-africa.streamlit.app/) · [Methodology](docs/methodology.md) · [Dataset card](docs/dataset-card.md) · [Data dictionary](docs/data-dictionary.md) · [Interoperability](docs/interoperability.md) · [Source resilience](docs/source-resilience.md) · [Archived releases](metadata/archived-releases.json) · [Contribute](CONTRIBUTING.md) · [Citation](CITATION.cff)
 
@@ -57,6 +57,10 @@ The **Africa AI Incident Observatory (AAIO)** is an independent, open-data respo
 | **Persistent release provenance** | DOI-backed snapshots are mapped to exact source commits, release URLs and deposited-file checksums rather than being treated as interchangeable with the evolving branch. |
 | **Public evidence links are monitored over time** | A weekly audit identifies broken, blocked or unstable evidence URLs without confusing temporary web failures with evidence invalidity. |
 
+## v0.3.0 — December incident review
+
+Four records document reported e-visa disclosure in Nigeria’s border assistant and synthetic political media affecting Nigeria and Kenya. The records include source dates, timing uncertainty and the scope of each verification.
+
 ## v0.2.3 — DOI-backed research archive
 
 The **19 core incidents remain unchanged**. v0.2.3 connects the evolving repository to AAIO's first verified persistent research-data archive.
@@ -88,7 +92,7 @@ These additions are **FAIR-oriented**, not a claim of formal FAIR certification.
 
 ## Dataset snapshot
 
-The current core dataset contains **19 source-traceable incidents** across **9 primary African countries**. It spans synthetic media, influence operations, health misinformation, financial scams, conflict information, model behaviour, government-policy integrity, clinical decision support and professional legal research.
+The current core dataset contains **23 source-traceable incidents** across **9 primary African countries**. It spans synthetic media, influence operations, health misinformation, financial scams, conflict information, model behaviour, government-policy integrity, clinical decision support and professional legal research.
 
 The project also maintains:
 
