@@ -9,8 +9,8 @@ authors:
 repository-code: "https://github.com/Briella009/Africa-AI-Incident-Observatory"
 url: "https://github.com/Briella009/Africa-AI-Incident-Observatory"
 license: "CC-BY-4.0"
-version: "0.3.0"
-date-released: "2026-12-15"
+version: "0.4.0"
+date-released: "2026-12-16"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.22789831"

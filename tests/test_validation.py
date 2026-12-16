@@ -15,12 +15,12 @@ def core_rows():
 
 def test_core_has_multiple_countries_sources_and_verification_dates():
     rows = core_rows()
-    assert len(rows) == 23
+    assert len(rows) == 24
     assert len({row['country'] for row in rows}) >= 8
     assert all(row['source_1_url'].startswith('https://') for row in rows)
 
     verification_dates = [date.fromisoformat(row['last_verified']) for row in rows]
-    assert all(value <= date(2026, 12, 14) for value in verification_dates)
+    assert all(value <= date(2026, 12, 16) for value in verification_dates)
     assert min(verification_dates) >= date(2026, 9, 8)
 
 
