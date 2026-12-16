@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0 - 2026-12-16
+
+- Added AAIO-0024 for the synthetic Lexus gift image following evidence review in #23.
+
 ## 0.3.0 - 2026-12-15
 
 - Added AAIO-0020 through AAIO-0023 following evidence reviews #18 through #21.
