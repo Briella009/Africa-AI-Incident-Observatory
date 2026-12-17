@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.0 - 2026-12-17
+
+- Added AAIO-0025 for Facebook investment ads impersonating a Ghanaian journalist and public figures. Evidence review #25 documents the source footage and limits of the reported removals.
+
 ## 0.4.0 - 2026-12-16
 
 - Added AAIO-0024 for the synthetic Lexus gift image following evidence review in #23.
