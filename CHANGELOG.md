@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.0 - 2026-12-18
+
+- Added two previously reported incidents after evidence review in #27 and #28. AAIO-0026 documents false MTN fire images. AAIO-0027 documents an altered video about Burkinabè miners in Guinea.
+
 ## 0.5.0 - 2026-12-17
 
 - Added AAIO-0025 for Facebook investment ads impersonating a Ghanaian journalist and public figures. Evidence review #25 documents the source footage and limits of the reported removals.
