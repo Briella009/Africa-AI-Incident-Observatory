@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.0 - 2026-12-19
+
+- Added separate records for the substituted Le Pen and Mélenchon speeches about Côte d’Ivoire (AAIO-0028 and AAIO-0029) and a synthetic image falsely attributed to Burkinabè state television (AAIO-0030). Evidence reviews #30–32.
+- Published two earlier submissions concerning Kodda Sall (AAIO-0031) and an Egyptian juvenile prosecution (AAIO-0032). Evidence reviews #33–34.
+
 ## 0.6.0 - 2026-12-18
 
 - Added two previously reported incidents after evidence review in #27 and #28. AAIO-0026 documents false MTN fire images. AAIO-0027 documents an altered video about Burkinabè miners in Guinea.
