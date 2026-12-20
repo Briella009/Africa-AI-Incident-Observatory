@@ -4,9 +4,9 @@
   "name": "Africa AI Incident Observatory",
   "alternateName": "AAIO",
   "description": "A source-traceable open research dataset documenting publicly evidenced AI incidents affecting African people, institutions and information environments, with explicit evidence confidence, provenance, multilingual discovery and operational-review layers.",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "datePublished": "2026-09-16",
-  "dateModified": "2026-12-19",
+  "dateModified": "2026-12-20",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "url": "https://github.com/Briella009/Africa-AI-Incident-Observatory",
   "identifier": {
@@ -33,7 +33,7 @@
     "@type": "Place",
     "name": "Africa"
   },
-  "temporalCoverage": "2023-08-20/2026-12-17",
+  "temporalCoverage": "2023-08-20/2026-12-19",
   "keywords": [
     "artificial intelligence",
     "AI incidents",

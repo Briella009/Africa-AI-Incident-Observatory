@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0 - 2026-12-20
+
+- Added AAIO-0033 after evidence review in #36. Egyptian prosecutors reported AI assistance in preparing a post about a university student’s death and ordered the author’s release against a financial guarantee.
+
 ## 0.7.0 - 2026-12-19
 
 - Added separate records for the substituted Le Pen and Mélenchon speeches about Côte d’Ivoire (AAIO-0028 and AAIO-0029) and a synthetic image falsely attributed to Burkinabè state television (AAIO-0030). Evidence reviews #30–32.
