@@ -5,14 +5,14 @@
 [![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://aaio-africa.streamlit.app/)
 [![Validate data](https://github.com/Briella009/Africa-AI-Incident-Observatory/actions/workflows/validate-data.yml/badge.svg)](https://github.com/Briella009/Africa-AI-Incident-Observatory/actions/workflows/validate-data.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22789831.svg)](https://doi.org/10.5281/zenodo.22789831)
-![Records](https://img.shields.io/badge/verified%20core%20records-33-0f766e)
-![Version](https://img.shields.io/badge/dataset-v0.8.0-516b78)
+![Records](https://img.shields.io/badge/verified%20core%20records-34-0f766e)
+![Version](https://img.shields.io/badge/dataset-v0.9.0-516b78)
 ![License](https://img.shields.io/badge/code-MIT-blue)
 ![Data](https://img.shields.io/badge/data-CC%20BY%204.0-green)
 
 **Dashboard:** https://aaio-africa.streamlit.app/
 
-**Current dataset:** v0.8.0 · 33 curated core records · 12 primary African countries · 3 multilingual source families · operational evidence provenance · AIID/OECD semantic interoperability · scheduled public-source resilience monitoring · DOI-backed v0.2.0 archive
+**Current dataset:** v0.9.0 · 34 curated core records · 12 primary African countries · 3 multilingual source families · operational evidence provenance · AIID/OECD semantic interoperability · scheduled public-source resilience monitoring · DOI-backed v0.2.0 archive
 
 **Quick links:** [Explore data](data/incidents.csv) · [Dashboard](https://aaio-africa.streamlit.app/) · [Methodology](docs/methodology.md) · [Dataset card](docs/dataset-card.md) · [Data dictionary](docs/data-dictionary.md) · [Interoperability](docs/interoperability.md) · [Source resilience](docs/source-resilience.md) · [Archived releases](metadata/archived-releases.json) · [Contribute](CONTRIBUTING.md) · [Citation](CITATION.cff)
 
@@ -92,7 +92,7 @@ These additions are **FAIR-oriented**, not a claim of formal FAIR certification.
 
 ## Dataset snapshot
 
-The current core dataset contains **33 source-traceable incidents** across **12 primary African countries**. It spans synthetic media, influence operations, health misinformation, financial scams, conflict information, model behaviour, government-policy integrity, clinical decision support and professional legal research.
+The current core dataset contains **34 source-traceable incidents** across **12 primary African countries**. It spans synthetic media, influence operations, health misinformation, financial scams, conflict information, model behaviour, government-policy integrity, clinical decision support and professional legal research.
 
 The project also maintains:
 

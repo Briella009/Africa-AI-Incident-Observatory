@@ -89,7 +89,7 @@ def test_export_validates_against_schema_and_covers_current_release(tmp_path):
     rows = sorted(source_rows(), key=lambda row: row["incident_id"])
     assert semver_tuple(VERSION) >= (0, 2, 0)
     assert payload["source_dataset"]["version"] == VERSION
-    assert payload["source_dataset"]["record_count"] == len(rows) == 33
+    assert payload["source_dataset"]["record_count"] == len(rows) == 34
     assert [record["aaio"]["incident_id"] for record in payload["records"]] == [
         row["incident_id"] for row in rows
     ]

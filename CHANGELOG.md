@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.0 - 2026-12-21
+
+- Added AAIO-0034 after evidence review in #38. Nigeria’s electoral commission reported removing more than 200,000 AI-generated photographs. The unit is photographs and the count is attributed to INEC.
+
 ## 0.8.0 - 2026-12-20
 
 - Added AAIO-0033 after evidence review in #36. Egyptian prosecutors reported AI assistance in preparing a post about a university student’s death and ordered the author’s release against a financial guarantee.
