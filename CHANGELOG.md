@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.0 - 2026-12-22
+
+- Added AAIO-0035 for fabricated remarks addressed to the three Alliance of Sahel States leaders (#40).
+- Updated AAIO-0034 with personnel suspensions and police referral in the broader Nigerian voter-register inquiry (#41). Individual responsibility for AI-generated photographs remains undetermined.
+
 ## 0.9.0 - 2026-12-21
 
 - Added AAIO-0034 after evidence review in #38. Nigeria’s electoral commission reported removing more than 200,000 AI-generated photographs. The unit is photographs and the count is attributed to INEC.
