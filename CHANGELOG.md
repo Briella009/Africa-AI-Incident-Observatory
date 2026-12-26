@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.11.0 - 2026-12-26
+
+- Added AAIO-0036 for fabricated Nigerian newspaper covers and newly documented newsroom responses (#43).
+- Added AAIO-0037 for a fabricated Obama endorsement in Kenya (#44).
+- Added AAIO-0038 for the false Sahel currency announcement in altered footage of Ibrahim Traoré (#45).
+
 ## 0.10.0 - 2026-12-22
 
 - Added AAIO-0035 for fabricated remarks addressed to the three Alliance of Sahel States leaders (#40).
