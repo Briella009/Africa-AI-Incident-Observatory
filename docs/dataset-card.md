@@ -21,8 +21,8 @@ AAIO was created to make that evidence easier to inspect, challenge, reuse and s
 
 ## Version
 
-- Dataset version: `0.10.0`
-- Release line: `0.10.x`
+- Dataset version: `0.11.0`
+- Release line: `0.11.x`
 - Canonical version marker: `VERSION`
 - Core data: `data/incidents.csv`
 - Data license: CC BY 4.0
@@ -40,7 +40,7 @@ The repository contains several intentionally distinct evidence layers.
 
 `data/incidents.csv` contains records that meet AAIO's core inclusion threshold: credible AI linkage, realised event, African nexus, traceable public evidence and calibrated wording.
 
-The current core release contains **35 records across 12 primary African countries**. The records span synthetic media, information operations, health misinformation, financial scams, conflict information, model behaviour, government-policy integrity, clinical decision support and professional legal research.
+The current core release contains **38 records across 12 primary African countries**. The records span synthetic media, information operations, health misinformation, financial scams, conflict information, model behaviour, government-policy integrity, clinical decision support and professional legal research.
 
 ### Multilingual discovery layer
 
