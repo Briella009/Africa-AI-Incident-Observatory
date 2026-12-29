@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.0 - 2026-12-29
+
+- Added AAIO-0039 for the fabricated Tinubu voice in an edited VeryDarkMan video. A December investigation quantified interactions on three posts (#47).
+
 ## 0.11.0 - 2026-12-26
 
 - Added AAIO-0036 for fabricated Nigerian newspaper covers and newly documented newsroom responses (#43).
